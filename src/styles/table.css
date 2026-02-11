@@ -1,0 +1,245 @@
+/* Table Container */
+.table-container {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Table wrapper - Handles horizontal scroll */
+.table-scroll-wrapper {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+  min-width: 0;
+}
+
+/* Account Table */
+.account-table {
+  width: 100%;
+  min-width: 1120px;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  background-color: white;
+}
+
+.account-table thead {
+  background-color: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.account-table th {
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background-color: #f9fafb;
+}
+
+.th-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Search Row */
+.search-row {
+  background-color: white;
+}
+
+.search-row th {
+  padding: 0.5rem 0.75rem;
+  background-color: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.column-search-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 0.3rem 0.4rem;
+  background-color: #f3f4f6;
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.column-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.75rem;
+  background-color: transparent;
+  color: #1f2937;
+  min-width: 0;
+}
+
+.column-search-input::placeholder {
+  color: #9ca3af;
+}
+
+.column-search-icon {
+  display: flex;
+  align-items: center;
+  color: #9ca3af;
+  flex-shrink: 0;
+}
+
+.column-search-icon svg {
+  width: 12px;
+  height: 12px;
+}
+
+.column-search-input:focus {
+  outline: none;
+}
+
+.column-search-container:has(.column-search-input:focus) {
+  border-color: #2563eb;
+  background-color: white;
+}
+
+.column-search {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  background-color: white;
+}
+
+.column-search:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Column widths - Must match for headers and cells */
+.account-table th:nth-child(1),
+.account-table td:nth-child(1) {
+  width: 120px;
+  min-width: 120px;
+}
+
+.account-table th:nth-child(2),
+.account-table td:nth-child(2) {
+  width: 200px;
+  min-width: 200px;
+}
+
+.account-table th:nth-child(3),
+.account-table td:nth-child(3) {
+  width: 150px;
+  min-width: 150px;
+}
+
+.account-table th:nth-child(4),
+.account-table td:nth-child(4) {
+  width: 150px;
+  min-width: 150px;
+}
+
+.account-table th:nth-child(5),
+.account-table td:nth-child(5) {
+  width: 200px;
+  min-width: 200px;
+}
+
+.account-table th:nth-child(6),
+.account-table td:nth-child(6) {
+  width: 120px;
+  min-width: 120px;
+}
+
+.account-table th:nth-child(7),
+.account-table td:nth-child(7) {
+  width: 180px;
+  min-width: 180px;
+}
+
+/* Table Body */
+.account-table tbody tr {
+  border-bottom: 1px solid #f3f4f6;
+  transition: background-color 0.15s;
+}
+
+.account-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.account-table td {
+  padding: 0.75rem;
+  color: #1f2937;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Table Footer / Pagination */
+.table-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem;
+  background-color: white;
+  border-top: 1px solid #e5e7eb;
+  flex-shrink: 0;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* Custom scrollbar for tbody - vertical scroll */
+.account-table tbody::-webkit-scrollbar {
+  width: 8px;
+}
+
+.account-table tbody::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.account-table tbody::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.account-table tbody::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom scrollbar for table-scroll-wrapper - horizontal scroll */
+.table-scroll-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-scroll-wrapper::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.table-scroll-wrapper::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.table-scroll-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
