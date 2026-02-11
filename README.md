@@ -5,7 +5,7 @@ I approached the design of the Account Search Page with modern tools (React, Typ
 ## Features
 
 - Advanced search with balance operators and date range filters
-- Column-based search with real-time filtering
+- Column-based search with filtering
 - Collapsible sidebar navigation
 - Responsive table with sticky headers
 - Filter panel with default and advanced options
